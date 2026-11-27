@@ -1,8 +1,7 @@
-# Valida la estructura JSON de los cuadernos (nbformat).
-# No se compilan ni se ejecutan: el curso introductorio incluye celdas con
-# SyntaxError a propósito (nombres inválidos, print de Python 2, etc.).
-# Unas pocas celdas de los cuadernos 25, 26 y 27 parecen material dañado
-# y quedan pendientes de revisión didáctica.
+# Valida la estructura JSON de los cuadernos (nbformat) y compila las celdas
+# de código. No se ejecutan: el curso incluye input(), errores didácticos y
+# ciclos infinitos. Las celdas con SyntaxError intencional llevan la etiqueta
+# raises-exception y se omiten en la compilación.
 
 name: Notebooks Smoke Test
 
@@ -37,24 +36,5 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Validar estructura de los notebooks
-        run: |
-          python - <<'PY'
-          import glob
-          import os
-          import sys
-
-          import nbformat
-
-          NOTEBOOKS = sorted(glob.glob("[0-9][0-9]_*.ipynb"))
-          NOTEBOOKS += sorted(glob.glob(os.path.join("soluciones", "[0-9][0-9]_*_soluciones.ipynb")))
-          NOTEBOOKS = [p for p in NOTEBOOKS if "Copy" not in os.path.basename(p)]
-          if not NOTEBOOKS:
-              sys.exit("[VALIDACIÓN] No se encontraron notebooks.")
-
-          for path in NOTEBOOKS:
-              nb = nbformat.read(path, as_version=4)
-              nbformat.validate(nb)
-              print(f"[OK] {path}")
-          print(f"[VALIDACIÓN] Estructura correcta en {len(NOTEBOOKS)} cuadernos.")
-          PY
+      - name: Validar estructura y compilación de los notebooks
+        run: python .github/scripts/validar_cuadernos.py
