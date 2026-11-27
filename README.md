@@ -113,13 +113,15 @@ En conjunto, las notebooks principales presentan y desarrollan los contenidos de
 
 ## 🛠️ Instalación y Uso
 
-¡Olvídate de configurar entornos locales complejos! Este repositorio está configurado para **GitHub Codespaces**.
+¡Olvídate de configurar entornos locales complejos! Este repositorio está configurado para **GitHub Codespaces** y para [contenedores de desarrollo](https://containers.dev/) de *Visual Studio Code*. No se usa una máquina virtual.
 
 1.  Haz clic en el botón **"Code"** (verde) arriba a la derecha.
 2.  Ve a la pestaña **"Codespaces"**.
 3.  Haz clic en **"Create codespace on main"**.
 
-El entorno se iniciará automáticamente con Python 3 y todas las extensiones necesarias listas para usar.
+El entorno se iniciará automáticamente con *Python* (según `.devcontainer/devcontainer.json`), las dependencias de `requirements.txt` y las extensiones de *Jupyter*. Abre los *notebooks* y ejecútalos en ese contenedor.
+
+También puedes abrir el repositorio en *VS Code* y elegir **Reopen in Container**. *Jupyter* corre dentro del contenedor.
 
 ### Ejecución Local (Opcional)
 
@@ -135,6 +137,7 @@ Si prefieres trabajar en tu máquina:
     ```bash
     python3 -m venv venv
     source venv/bin/activate  # En Windows: venv\Scripts\activate
+    python -m pip install -r requirements.txt
     ```
 
 3.  **Iniciar Jupyter**
