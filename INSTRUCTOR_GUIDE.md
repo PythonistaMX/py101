@@ -15,7 +15,9 @@ Su funcion es establecer las bases del lenguaje antes de avanzar hacia:
 
 La progresion posterior hacia py2xx y py3xx depende de que en Py101 se consoliden con claridad la sintaxis, el flujo de control, las funciones, las colecciones, el trabajo con archivos y la organizacion inicial del codigo.
 
-## Estructura sugerida (16 sesiones, 2 horas)
+## Estructura sugerida (32 horas: 16 sesiones de 2 horas)
+
+Duracion oficial: 32 horas.
 
 1. Sesion 1-3: Fundamentos y entorno (01-05).
 2. Sesion 4-7: Tipos y colecciones (06-10).

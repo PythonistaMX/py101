@@ -56,7 +56,7 @@ Al concluir Py101, la persona estudiante será capaz de:
 
 ## 📅 Temario y Estructura
 
-El contenido está dividido en cuadernos (notebooks) progresivos:
+El contenido está dividido en cuadernos (notebooks) progresivos. La duración del curso es de **32 horas**, en 16 sesiones de 2 horas. El desglose por sesión está en la [guía del instructor](INSTRUCTOR_GUIDE.md).
 
 ### 🧾 Operación Docente
 
