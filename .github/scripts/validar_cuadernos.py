@@ -22,8 +22,12 @@ COMANDOS_INSTALACION = {"pip", "pip3", "conda"}
 
 def cuadernos() -> list[str]:
     rutas = sorted(glob.glob("[0-9][0-9]_*.ipynb"))
-    rutas += sorted(glob.glob(os.path.join("soluciones", "[0-9][0-9]_*_soluciones.ipynb")))
-    rutas += sorted(glob.glob(os.path.join("ejercicios_resueltos", "*.ipynb")))
+    rutas += sorted(glob.glob(os.path.join(
+        "ejercicios", "[0-9][0-9]_*_ejercicios.ipynb"
+    )))
+    rutas += sorted(glob.glob(os.path.join(
+        "soluciones", "[0-9][0-9]_*_soluciones.ipynb"
+    )))
     return [p for p in rutas if "Copy" not in os.path.basename(p)]
 
 
