@@ -3,7 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Made%20with-Jupyter-orange?logo=jupyter&logoColor=white)](https://jupyter.org/try)
 [![Dev Containers](https://img.shields.io/badge/Dev%20Containers-blue?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect?url=vscode://ms-vscode-remote.remote-containers/cloneInVolume?url=https://github.com/PythonistaMX/py101)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-yellow.svg)](LICENSE) [![Contenido: CC BY 4.0](https://img.shields.io/badge/Contenido-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/deed.es)
 [![Open in Codespaces](https://github.com/codespaces/badge.svg)](https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=152273296)
 
 > Estado: ✅ Curso Activo | Nivel: Básico
@@ -71,24 +71,25 @@ Para impartición con **GitHub Codespaces**, consulta la guía operativa docente
 
 ### 🧩 Ejercicios y soluciones
 
-El repositorio incluye ejercicios para todos los bloques del curso, organizados en dos carpetas paralelas con los mismos nombres de archivo:
+El repositorio sigue la misma organización que el resto de la serie **py1xx**:
 
-* [ejercicios](ejercicios): cuadernos solo con los enunciados y una celda vacía para escribir la solución.
-* [ejercicios_resueltos](ejercicios_resueltos): los mismos enunciados con su solución comentada, precedida por una explicación.
+* [img](img): imágenes utilizadas por los cuadernos.
+* [ejercicios](ejercicios): hojas solo con los enunciados y una celda vacía para escribir la solución.
+* [soluciones](soluciones): las mismas hojas con la solución comentada, precedida por una explicación.
 
-Cada archivo corresponde a un intervalo de cuadernos del curso:
+Cada hoja de `ejercicios` tiene su hoja equivalente en `soluciones`. Los nombres siguen el patrón `NN_<tema>_ejercicios.ipynb` y `NN_<tema>_soluciones.ipynb`, donde `NN` es el número del primer cuaderno del curso que cubre la hoja:
 
-| Archivo | Cuadernos cubiertos |
-|---|---|
-| `ejercicios_1-10.ipynb` | 01 a 10 |
-| `ejercicios_5-9.ipynb` | 05, 08 y 09 (complemento) |
-| `ejercicios_10-14.ipynb` | 10 a 14 |
-| `ejercicios_12-15.ipynb` | 12 a 15 (complemento) |
-| `ejercicios_15.ipynb` | 15 |
-| `ejercicios_16-21.ipynb` | 16 a 21 |
-| `ejercicios_22-23.ipynb` | 22 y 23 |
-| `ejercicios_24-26.ipynb` | 24 a 26 |
-| `ejercicios_27-31.ipynb` | 27 a 31 |
+| Hoja (`NN_<tema>`) | Cuadernos cubiertos | Ejercicios | Soluciones |
+|---|---|---|---|
+| `01_cuadernos_01-10` | 01 a 10 | [ejercicios](ejercicios/01_cuadernos_01-10_ejercicios.ipynb) | [soluciones](soluciones/01_cuadernos_01-10_soluciones.ipynb) |
+| `05_complemento_cuadernos_05-09` | 05, 08 y 09 (complemento) | [ejercicios](ejercicios/05_complemento_cuadernos_05-09_ejercicios.ipynb) | [soluciones](soluciones/05_complemento_cuadernos_05-09_soluciones.ipynb) |
+| `10_cuadernos_10-14` | 10 a 14 | [ejercicios](ejercicios/10_cuadernos_10-14_ejercicios.ipynb) | [soluciones](soluciones/10_cuadernos_10-14_soluciones.ipynb) |
+| `12_complemento_cuadernos_12-15` | 12 a 15 (complemento) | [ejercicios](ejercicios/12_complemento_cuadernos_12-15_ejercicios.ipynb) | [soluciones](soluciones/12_complemento_cuadernos_12-15_soluciones.ipynb) |
+| `15_cuaderno_15` | 15 | [ejercicios](ejercicios/15_cuaderno_15_ejercicios.ipynb) | [soluciones](soluciones/15_cuaderno_15_soluciones.ipynb) |
+| `16_cuadernos_16-21` | 16 a 21 | [ejercicios](ejercicios/16_cuadernos_16-21_ejercicios.ipynb) | [soluciones](soluciones/16_cuadernos_16-21_soluciones.ipynb) |
+| `22_cuadernos_22-23` | 22 y 23 | [ejercicios](ejercicios/22_cuadernos_22-23_ejercicios.ipynb) | [soluciones](soluciones/22_cuadernos_22-23_soluciones.ipynb) |
+| `24_cuadernos_24-26` | 24 a 26 | [ejercicios](ejercicios/24_cuadernos_24-26_ejercicios.ipynb) | [soluciones](soluciones/24_cuadernos_24-26_soluciones.ipynb) |
+| `27_cuadernos_27-31` | 27 a 31 | [ejercicios](ejercicios/27_cuadernos_27-31_ejercicios.ipynb) | [soluciones](soluciones/27_cuadernos_27-31_soluciones.ipynb) |
 
 Los ejercicios nuevos indican su nivel de dificultad (básico, intermedio o avanzado) y, dentro de cada bloque, se ordenan de menor a mayor dificultad. Los ejercicios que crean archivos, módulos o entornos virtuales trabajan en una carpeta temporal que se elimina al terminar.
 
@@ -167,9 +168,10 @@ Si prefieres trabajar en tu máquina:
 
 Este material es desarrollado y mantenido por José Luis Chiquete Valdivieso.
 
-El repositorio se distribuye bajo la licencia indicada en [LICENSE](LICENSE).
+El repositorio usa una licencia dual:
 
-Para detalles legales y de reutilización, consulta directamente ese archivo.
+*   **Contenido** (textos, explicaciones, enunciados, imágenes y demás material de los cuadernos): [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Es la licencia que indica el pie de cada cuaderno. Puedes compartir y adaptar el contenido, incluso con fines comerciales, dando el crédito apropiado, enlazando la licencia e indicando si hiciste cambios.
+*   **Código** (archivos de código fuente, scripts y celdas de código de ejemplo): licencia **MIT**. Véase el archivo [LICENSE](LICENSE) para los términos completos.
 
 ---
 

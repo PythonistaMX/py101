@@ -41,9 +41,9 @@ Duracion oficial: 32 horas.
 - La prioridad docente debe estar en comprension, practica guiada y claridad conceptual, no en cubrir rapidamente demasiados temas.
 - Las conexiones con cursos posteriores pueden anticiparse, pero sin desplazar el foco del curso actual.
 
-## Uso de la carpeta ejercicios_resueltos
+## Uso de las carpetas ejercicios y soluciones
 
-- La carpeta ejercicios_resueltos funciona como material complementario de refuerzo.
+- Las carpetas ejercicios (enunciados) y soluciones (soluciones comentadas) funcionan como material complementario de refuerzo.
 - Sus cuadernos retoman temas ya estudiados en las notebooks numeradas del curso principal.
 - Debe utilizarse para consolidacion, practica guiada y preparacion de actividades tipo entrevista o evaluaciones breves.
 - No sustituye la explicacion central de clase ni el recorrido principal del curso.
@@ -68,7 +68,7 @@ Duracion oficial: 32 horas.
 - Abrir notebooks troncales de la sesion en Codespaces.
 - Ejecutar celdas clave para validar kernel y salidas esperadas.
 - Verificar que material de apoyo y evaluacion este publicado.
-- Confirmar que los ejercicios resueltos y no resueltos correspondan al bloque.
+- Confirmar que las hojas de ejercicios y de soluciones correspondan al bloque.
 
 ## Checklist de cierre de bloque
 
