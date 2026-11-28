@@ -153,3 +153,7 @@ Este material es desarrollado y mantenido por José Luis Chiquete Valdivieso.
 El repositorio se distribuye bajo la licencia indicada en [LICENSE](LICENSE).
 
 Para detalles legales y de reutilización, consulta directamente ese archivo.
+
+---
+
+<p align="center">&copy; José Luis Chiquete Valdivieso. 2017-2027.</p>
