@@ -69,13 +69,30 @@ Para impartición con **GitHub Codespaces**, consulta la guía operativa docente
 * [Política Editorial](POLITICA_EDITORIAL.md)
 * [Política de Versionado por Cohorte](POLITICA_VERSIONADO_COHORTE.md)
 
-### 🧩 Ejercicios Resueltos
+### 🧩 Ejercicios y soluciones
 
-La carpeta [ejercicios_resueltos](ejercicios_resueltos) reúne cuadernos complementarios con ejercicios tipo entrevista, breves y accionables, construidos a partir de los temas estudiados en las notebooks numeradas de la raíz del repositorio.
+El repositorio incluye ejercicios para todos los bloques del curso, organizados en dos carpetas paralelas con los mismos nombres de archivo:
 
-Su propósito no es sustituir el curso principal, sino servir como material de refuerzo después de las sesiones remotas en vivo. En estos cuadernos se retoman conceptos ya vistos en clase y se aplican en problemas cortos con soluciones directas, de modo que la persona estudiante pueda practicar reconocimiento de patrones, lectura de código y resolución de ejercicios guiados.
+* [ejercicios](ejercicios): cuadernos solo con los enunciados y una celda vacía para escribir la solución.
+* [ejercicios_resueltos](ejercicios_resueltos): los mismos enunciados con su solución comentada, precedida por una explicación.
 
-En conjunto, las notebooks principales presentan y desarrollan los contenidos del curso, mientras que la carpeta [ejercicios_resueltos](ejercicios_resueltos) ofrece ejemplos adicionales resueltos para consolidar el aprendizaje.
+Cada archivo corresponde a un intervalo de cuadernos del curso:
+
+| Archivo | Cuadernos cubiertos |
+|---|---|
+| `ejercicios_1-10.ipynb` | 01 a 10 |
+| `ejercicios_5-9.ipynb` | 05, 08 y 09 (complemento) |
+| `ejercicios_10-14.ipynb` | 10 a 14 |
+| `ejercicios_12-15.ipynb` | 12 a 15 (complemento) |
+| `ejercicios_15.ipynb` | 15 |
+| `ejercicios_16-21.ipynb` | 16 a 21 |
+| `ejercicios_22-23.ipynb` | 22 y 23 |
+| `ejercicios_24-26.ipynb` | 24 a 26 |
+| `ejercicios_27-31.ipynb` | 27 a 31 |
+
+Los ejercicios nuevos indican su nivel de dificultad (básico, intermedio o avanzado) y, dentro de cada bloque, se ordenan de menor a mayor dificultad. Los ejercicios que crean archivos, módulos o entornos virtuales trabajan en una carpeta temporal que se elimina al terminar.
+
+Su propósito no es sustituir el curso principal, sino servir como material de refuerzo después de las sesiones remotas en vivo, para practicar el reconocimiento de patrones, la lectura de código y la resolución de problemas breves.
 
 ### 📚 Contenidos
 
