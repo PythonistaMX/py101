@@ -1,11 +1,13 @@
-# Valida la estructura JSON de los cuadernos (nbformat) y compila las celdas
-# de código. No se ejecutan: el curso incluye input(), errores didácticos y
-# ciclos infinitos. Las celdas con SyntaxError intencional llevan la etiqueta
-# raises-exception y se omiten en la compilación.
+---
+# Valida la estructura JSON de los cuadernos (nbformat) y compila las
+# celdas de código. No se ejecutan: el curso incluye input(), errores
+# didácticos y ciclos infinitos. Las celdas con SyntaxError intencional
+# llevan la etiqueta raises-exception y se omiten en la compilación.
+# Un job aparte recorre el historial con gitleaks.
 
 name: Notebooks Smoke Test
 
-on:
+"on":
   pull_request:
     branches: [main]
   push:
@@ -20,12 +22,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
 
       - name: Configurar Python 3.12
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        # v7.1.0
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: "3.12"
           cache: pip
@@ -38,3 +42,19 @@ jobs:
 
       - name: Validar estructura y compilación de los notebooks
         run: python .github/scripts/validar_cuadernos.py
+
+      - name: Comprobar el enlace del logo de portada
+        run: python .github/scripts/validar_pythonista.py
+
+  gitleaks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Detectar secretos en el historial
+        run: bash .github/scripts/ejecutar_gitleaks.sh
