@@ -21,8 +21,8 @@ Este curso forma parte de la serie **Fundamentos de Python (py1xx)**, la cual co
 | **py101** | **Introducción a Python 3** | **✅ Este curso** |
 | **py111** | POO con Python 3 | Siguiente paso |
 | **py121** | Biblioteca estándar de Python | Futuro |
-| **py131** | Estructuras de Datos y Algoritmia con Python | Futuro |
-| **py141** | Acceso a Datos con Python | Futuro |
+| **py131** | Acceso a Datos con Python | Futuro |
+| **py141** | Estructuras de Datos y Algoritmia con Python | Futuro |
 
 Después del tronco común, la trayectoria puede continuar hacia:
 
